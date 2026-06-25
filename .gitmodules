@@ -1,0 +1,3 @@
+[submodule "components/esp-tb6612-h-bridge"]
+	path = components/esp-tb6612-h-bridge
+	url = https://github.com/smartsensingme/esp-tb6612-h-bridge.git

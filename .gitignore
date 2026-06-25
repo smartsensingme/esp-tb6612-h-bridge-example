@@ -1,0 +1,38 @@
+# ESP-IDF build and config files
+build/
+sdkconfig
+sdkconfig.old
+sdkconfig.defaults.old
+bootloader.bin
+partition-table.bin
+esp-tb6612-h-bridge.bin
+
+# OS temporary files
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+.*.swp
+.*.swo
+
+# IDE and editors
+.vscode/
+.idea/
+.cache/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
